@@ -1,0 +1,5 @@
+customtkinter
+moviepy
+tkinterdnd2
+pyinstaller
+google-generativeai
